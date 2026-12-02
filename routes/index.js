@@ -20,6 +20,7 @@ const RoleDepartmentRouter = require("./roleDepartment.routes");
 const RoleDepartmentCompanyRouter = require("./roleDepartmentCompany.routes");
 const performanceInvoiceRoutes = require("./performanceInvoice.route");
 const Vendor = require("./vendor.routes");
+const QualityPackaging = require("./qp.routes");
 
 // SECURITY: previously, most route files below had no authentication
 // middleware at all, meaning almost every endpoint (orders, purchases,
@@ -55,4 +56,5 @@ router.use("/material",MaterialRouter);
 router.use("/roleDepartment",RoleDepartmentRouter);
 router.use("/roleDepartmentCompany",RoleDepartmentCompanyRouter);
 router.use("/performance-invoice", performanceInvoiceRoutes);
+router.use("/qp", QualityPackaging);
 module.exports = router;
